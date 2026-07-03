@@ -1,0 +1,137 @@
+:root {
+    /* Paleta Corporativa */
+    --color-primario: #0056b3;
+    --color-secundario: #6c757d;
+    --color-exito: #28a745;
+    --color-advertencia: #ffc107;
+    --color-peligro: #dc3545;
+    --color-fondo: #f8f9fa;
+    --color-texto: #333333;
+    --color-borde: #dee2e6;
+    
+    /* Sombras y Radios */
+    --sombra-tarjeta: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --sombra-focus: 0 0 0 3px rgba(0, 86, 179, 0.25);
+    --radio-borde: 6px;
+    --radio-badge: 12px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.btn {
+    display: inline-block;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--radio-borde);
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--color-primario);
+    color: #ffffff;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: #004494;
+    box-shadow: var(--sombra-focus);
+    outline: none;
+}
+
+.btn-secondary {
+    background-color: var(--color-secundario);
+    color: #ffffff;
+}
+
+.btn-secondary:hover, .btn-secondary:focus {
+    background-color: #5a6268;
+    box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.25);
+    outline: none;
+}
+
+.btn-danger {
+    background-color: var(--color-peligro);
+    color: #ffffff;
+}
+
+.btn-danger:hover, .btn-danger:focus {
+    background-color: #c82333;
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.25);
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--color-primario);
+    box-shadow: var(--sombra-focus);
+    outline: none;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    box-shadow: var(--sombra-tarjeta);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    margin-top: 0;
+    color: var(--color-primario);
+    border-bottom: 2px solid var(--color-fondo);
+    padding-bottom: 10px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    border-radius: var(--radio-badge);
+    color: #ffffff;
+}
+
+.badge-alta {
+    background-color: var(--color-peligro);
+}
+
+.badge-media {
+    background-color: var(--color-advertencia);
+    color: #212529; /* Texto oscuro para mejor contraste */
+}
+
+.badge-baja {
+    background-color: var(--color-exito);
+}

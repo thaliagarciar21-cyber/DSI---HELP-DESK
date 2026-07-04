@@ -4,68 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Help Desk - Reportar Incidente</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header>
-        <img src="assets/img/logo.png" alt="Logo oficial del Sistema Help Desk" width="120">
-        <h1>Reportar Nuevo Incidente</h1>
+        <div class="header-content">
+            <img src="assets/img/logo.png" alt="Logo oficial del Sistema Help Desk" width="120">
+            <h1>Reportar Nuevo Incidente</h1>
+        </div>
     </header>
 
     <nav>
         <ul>
-            <li><a href="index.html">Dashboard Principal</a></li>
+            <li><a href="dashboard.html">Dashboard Principal</a></li>
             <li><a href="reportar.html">Reportar Incidente</a></li>
             <li><a href="tickets.html">Listado de Tickets</a></li>
         </ul>
     </nav>
 
     <main>
-        <section>
-            <h2>Formulario de Captura de Datos</h2>
+        <section class="card">
+            <h2 class="card-title">Formulario de Captura de Datos</h2>
             <p>Por favor, complete todos los campos para registrar un nuevo ticket de soporte en la plataforma.</p>
             
             <form action="tickets.html" method="GET">
-                <p>
-                    <label for="titulo">Título del incidente:</label><br>
-                    <input type="text" id="titulo" name="titulo" placeholder="Ej. Fallo de conexión en planta alta" required>
-                </p>
+                <div class="form-group">
+                    <label class="form-label" for="titulo">Título del incidente:</label>
+                    <input type="text" id="titulo" name="titulo" class="form-control" placeholder="Ej. Fallo de conexión en planta alta" required>
+                </div>
 
-                <p>
-                    <label for="categoria">Categoría del problema:</label><br>
-                    <select id="categoria" name="categoria" required>
+                <div class="form-group">
+                    <label class="form-label" for="categoria">Categoría del problema:</label>
+                    <select id="categoria" name="categoria" class="form-control" required>
                         <option value="">-- Seleccione una categoría --</option>
                         <option value="red">Red</option>
                         <option value="hardware">Hardware</option>
                         <option value="software">Software</option>
                     </select>
-                </p>
+                </div>
 
-                <fieldset>
-                    <legend>Nivel de Prioridad</legend>
-                    <p>
-                        <input type="radio" id="prioridad-alta" name="prioridad" value="alta" required>
-                        <label for="prioridad-alta">Alta</label>
-                    </p>
-                    <p>
-                        <input type="radio" id="prioridad-media" name="prioridad" value="media">
-                        <label for="prioridad-media">Media</label>
-                    </p>
-                    <p>
-                        <input type="radio" id="prioridad-baja" name="prioridad" value="baja">
-                        <label for="prioridad-baja">Baja</label>
-                    </p>
-                </fieldset>
+                <div class="form-group">
+                    <fieldset style="border: 1px solid var(--color-borde); border-radius: var(--radio-borde); padding: 15px;">
+                        <legend class="form-label" style="padding: 0 5px;">Nivel de Prioridad</legend>
+                        <div style="display: flex; gap: 15px;">
+                            <label><input type="radio" id="prioridad-alta" name="prioridad" value="alta" required> Alta</label>
+                            <label><input type="radio" id="prioridad-media" name="prioridad" value="media"> Media</label>
+                            <label><input type="radio" id="prioridad-baja" name="prioridad" value="baja"> Baja</label>
+                        </div>
+                    </fieldset>
+                </div>
 
-                <p>
-                    <label for="descripcion">Descripción detallada del incidente:</label><br>
-                    <textarea id="descripcion" name="descripcion" rows="5" cols="40" placeholder="Escriba aquí los detalles del fallo..." required></textarea>
-                </p>
+                <div class="form-group">
+                    <label class="form-label" for="descripcion">Descripción detallada del incidente:</label>
+                    <textarea id="descripcion" name="descripcion" class="form-control" rows="5" placeholder="Escriba aquí los detalles del fallo..." required></textarea>
+                </div>
 
-                <p>
-                    <button type="submit">Registrar Ticket</button>
-                    <button type="reset">Limpiar Formulario</button>
-                </p>
+                <div class="form-group" style="margin-top: 20px;">
+                    <button type="submit" class="btn btn-primary">Registrar Ticket</button>
+                    <button type="reset" class="btn btn-secondary">Limpiar Formulario</button>
+                </div>
             </form>
         </section>
     </main>

@@ -129,9 +129,126 @@ body {
 
 .badge-media {
     background-color: var(--color-advertencia);
-    color: #212529; /* Texto oscuro para mejor contraste */
+    color: #212529; 
 }
 
 .badge-baja {
     background-color: var(--color-exito);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    max-width: 60px;
+    height: auto;
+    margin-right: 15px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    background-color: #343a40;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center; 
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: var(--color-secundario);
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    text-align: left;
+}
+
+table th {
+    background-color: var(--color-fondo);
+    color: var(--color-primario);
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+@media (max-width: 767px) {
+    header .header-content {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+    }
+
+    header img {
+        margin: 0 0 10px 0;
+    }
+
+    nav ul {
+        flex-direction: column; 
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid #495057;
+    }
+
+    .form-control, .btn {
+        width: 100%; 
+    }
 }

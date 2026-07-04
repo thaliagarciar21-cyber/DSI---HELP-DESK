@@ -4,38 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Help Desk - Dashboard Principal</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header>
-        <img src="assets/img/logo.png" alt="Logo oficial del Sistema Help Desk" width="120">
-        <h1>Sistema de Gestión de Incidentes (Help Desk)</h1>
+        <div class="header-content">
+            <img src="assets/img/logo.png" alt="Logo oficial del Sistema Help Desk">
+            <h1>Sistema de Gestión de Incidentes (Help Desk)</h1>
+        </div>
     </header>
 
     <nav>
         <ul>
-            <li><a href="index.html">Dashboard Principal</a></li>
+            <li><a href="dashboard.html">Dashboard Principal</a></li>
             <li><a href="reportar.html">Reportar Incidente</a></li>
             <li><a href="tickets.html">Listado de Tickets</a></li>
         </ul>
     </nav>
 
     <main>
-        <section>
-            <h2>Bienvenido al Dashboard</h2>
+        <section class="card">
+            <h2 class="card-title">Bienvenido al Dashboard</h2>
             <p>Desde este panel usted puede gestionar y monitorear todos los incidentes reportados en la infraestructura tecnológica.</p>
         </section>
 
-        <section>
-            <h2>Resumen del Sistema</h2>
-            <article>
-                <h3>Tickets Pendientes</h3>
-                <p>Actualmente existen 3 tickets que requieren atención inmediata por parte del equipo de soporte.</p>
-            </article>
-            <article>
-                <h3>Tickets Resueltos Hoy</h3>
-                <p>Se han solucionado 5 incidentes técnicos en las últimas 24 horas de operación.</p>
-            </article>
+        <section class="card">
+            <h2 class="card-title">Resumen del Sistema</h2>
+            <p><strong>Tickets Pendientes:</strong> Actualmente existen <span class="badge badge-alta">3 tickets</span> que requieren atención inmediata por parte del equipo de soporte.</p>
+            <p><strong>Tickets Resueltos Hoy:</strong> Se han solucionado <span class="badge badge-baja">5 incidentes</span> técnicos en las últimas 24 horas de operación.</p>
+            <button class="btn btn-primary">Actualizar Datos</button>
         </section>
     </main>
 
